@@ -98,16 +98,16 @@ _**Even if you fail a thousand times, it doesn't mean you'll fail at everything.
 <summary>⚡ Recent Activities</summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-2. ℹ️ Labeled PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+1. 🚀 Published release [v1.1.0](https://github.com/mitsuki31/QuestFlow/releases/tag/v1.1.0) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+2. 🎉 Merged PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
 3. ℹ️ Labeled PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
 4. ℹ️ Labeled PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-5. 💪 Opened PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-6. ℹ️ Assigned PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-7. 🎉 Merged PR [#9](https://github.com/mitsuki31/QuestFlow/pull/9) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-8. ℹ️ Labeled PR [#9](https://github.com/mitsuki31/QuestFlow/pull/9) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-9. 💪 Opened PR [#9](https://github.com/mitsuki31/QuestFlow/pull/9) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
-10. ℹ️ Assigned PR [#9](https://github.com/mitsuki31/QuestFlow/pull/9) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+5. ℹ️ Labeled PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+6. ℹ️ Labeled PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+7. 💪 Opened PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+8. ℹ️ Assigned PR [#10](https://github.com/mitsuki31/QuestFlow/pull/10) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+9. 🎉 Merged PR [#9](https://github.com/mitsuki31/QuestFlow/pull/9) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
+10. ℹ️ Labeled PR [#9](https://github.com/mitsuki31/QuestFlow/pull/9) in [mitsuki31/QuestFlow](https://github.com/mitsuki31/QuestFlow)
 <!--END_SECTION:activity-->
 
 </details>
